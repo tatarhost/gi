@@ -8,10 +8,18 @@ android {
 
     defaultConfig {
         applicationId 'fun.cheatlab.gi'
-        minSdk 24
-        targetSdk 35
-        versionCode 1
-        versionName '1.0.0'
+        minSdk 23
+        // Android 13-compatible target while keeping the app compatible with newer Android versions.
+        targetSdk 32
+        versionCode 2
+        versionName '1.0.1'
+    }
+
+    // Produce one universal APK instead of device-specific split APKs.
+    splits {
+        abi {
+            enable false
+        }
     }
 }
 
